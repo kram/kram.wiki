@@ -3,3 +3,4 @@
 
 ## Types
 * [Values](https://github.com/zegl/Gus/wiki/Values)
+* [Class](https://github.com/zegl/Gus/wiki/Class)
