@@ -1,0 +1,25 @@
+# List
+
+A `List` is a type that holds other types (or other lists) in a numeric index.
+
+## Using Lists
+
+```dart
+var fruit = ["apple", "orange", "banana"]
+```
+
+### Adding to the end of a list
+
+```dart
+fruit.Push("pineapple")
+
+// fruit is now ["apple", "orange", "banana", "pineapple"]
+```
+
+### Getting the last item of a list
+
+```dart
+fruit.Pop() // "pineapple"
+
+// fruit is now ["apple", "orange", "banana"]
+```
