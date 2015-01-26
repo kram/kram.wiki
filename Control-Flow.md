@@ -1,14 +1,15 @@
-<h2>Control Flow</h2>
-	<h3>If / Else</h3>
-	<p>
-		<code>if</code> and <code>else</code> are currently the only available constrol structures implemented in Gus.
+# If / Else
 
-		<pre>if condition {
+`if` and `else` are currently the only available control structures implemented in Gus.
+
+```dart
+if condition {
 	// Was true
 } else {
 	// Not true
-}</pre>
+}```
 
-		<pre>if condition {
+```dart
+if condition {
 	// Was true
-}</pre>
+}```
