@@ -1,0 +1,1 @@
+*Ranges* is an easy way to create and initialize [Lists](https://github.com/zegl/Gus/wiki/List).
