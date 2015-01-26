@@ -1,5 +1,7 @@
 ## Gus
+* [Getting Started](https://github.com/zegl/Gus/wiki/Getting-Started)
 * [Control Flow](https://github.com/zegl/Gus/wiki/Control-Flow)
+* [Contributing](https://github.com/zegl/Gus/wiki/Contributing)
 
 ## Libraries
 * [IO](https://github.com/zegl/Gus/wiki/Library-IO)
