@@ -1,17 +1,17 @@
-{% block content %}
-	<h2>Libraries / Strings</h2>
-	<h3><code>Strings.ToUpper(string value)</code></h3>
-	<p>
-		Returns the uppercase version of <code>value</code>
+# Libraries / Strings
 
-		<pre>Strings.ToUpper("Hello World!") // "HELLO WORLD!"</pre>
-	</p>
+## `Strings.ToUpper(string value)`
 
+Returns the uppercase version of `value`
 
-	<h3><code>Strings.ToLower(string value)</code></h3>
-	<p>
-		Returns the lowercase version of <code>value</code>
+```dart
+Strings.ToUpper("Hello World!") // "HELLO WORLD!"
+```
 
-		<pre>Strings.ToLower("Hello World!") // "hello world!"</pre>
-	</p>
-{% endblock %}
+## `Strings.ToLower(string value)`
+
+Returns the lowercase version of `value`
+
+```dart
+Strings.ToLower("Hello World!") // "hello world!"
+```
