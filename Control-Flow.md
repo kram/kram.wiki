@@ -7,9 +7,11 @@ if condition {
 	// Was true
 } else {
 	// Not true
-}```
+}
+```
 
 ```dart
 if condition {
 	// Was true
-}```
+}
+```
