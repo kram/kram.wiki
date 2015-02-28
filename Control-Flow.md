@@ -39,13 +39,13 @@ for var num in 1...5 {
 ```
 
 ```dart
-for var num in 1...5 {
-    IO.Println(num)
+for var item in [1, 2, 3, "last"] {
+	IO.Println(item)
 }
 ```
 
 ```dart
-for var num in 1...5 {
-    IO.Println(num)
+for var value in [1000, 2000, 3000, 4000, 5000] {
+	IO.Println(value)	
 }
 ```
