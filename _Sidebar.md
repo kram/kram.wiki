@@ -6,6 +6,7 @@
 ## Libraries
 * [IO](https://github.com/zegl/Gus/wiki/Library-IO)
 * [Strings](https://github.com/zegl/Gus/wiki/Library-Strings)
+* [File](https://github.com/zegl/Gus/wiki/Library-File)
 
 ## Types
 * [Values](https://github.com/zegl/Gus/wiki/Values)
