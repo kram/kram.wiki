@@ -23,3 +23,11 @@ fruit.Pop() // "pineapple"
 
 // fruit is now ["apple", "orange", "banana"]
 ```
+
+### Accessing a list item
+
+```dart
+var fruit = ["apple", "orange", "banana", "pineapple"]
+
+IO.Println(fruit[1]) // "orange"
+```
