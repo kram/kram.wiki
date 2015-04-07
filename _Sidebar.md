@@ -8,10 +8,10 @@
 * [File](https://github.com/zegl/Gus/wiki/Library-File)
 
 ## Types
-* [Introduction](https://github.com/zegl/Gus/wiki/Types_Builtin)
-* [Number](https://github.com/zegl/Gus/wiki/Types_Number)
-* [String](https://github.com/zegl/Gus/wiki/Types_String)
-* [Bool](https://github.com/zegl/Gus/wiki/Types_Bool)
-* [Null](https://github.com/zegl/Gus/wiki/Types_Null)
-* [List](https://github.com/zegl/Gus/wiki/Types_List)
-* [Map](https://github.com/zegl/Gus/wiki/Types_Map)
+* [Introduction](https://github.com/zegl/Gus/wiki/Types-Builtin)
+* [Number](https://github.com/zegl/Gus/wiki/Types-Number)
+* [String](https://github.com/zegl/Gus/wiki/Types-String)
+* [Bool](https://github.com/zegl/Gus/wiki/Types-Bool)
+* [Null](https://github.com/zegl/Gus/wiki/Types-Null)
+* [List](https://github.com/zegl/Gus/wiki/Types-List)
+* [Map](https://github.com/zegl/Gus/wiki/Types-Map)
