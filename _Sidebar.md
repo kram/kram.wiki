@@ -5,11 +5,13 @@
 
 ## Libraries
 * [IO](https://github.com/zegl/Gus/wiki/Library-IO)
-* [Strings](https://github.com/zegl/Gus/wiki/Library-Strings)
 * [File](https://github.com/zegl/Gus/wiki/Library-File)
 
 ## Types
-* [Values](https://github.com/zegl/Gus/wiki/Values)
-* [Class](https://github.com/zegl/Gus/wiki/Class)
-* [List](https://github.com/zegl/Gus/wiki/List)
-* [Range](https://github.com/zegl/Gus/wiki/Range)
+* [Introduction](https://github.com/zegl/Gus/wiki/Types_Builtin)
+* [Number](https://github.com/zegl/Gus/wiki/Types_Number)
+* [String](https://github.com/zegl/Gus/wiki/Types_String)
+* [Bool](https://github.com/zegl/Gus/wiki/Types_Bool)
+* [Null](https://github.com/zegl/Gus/wiki/Types_Null)
+* [List](https://github.com/zegl/Gus/wiki/Types_List)
+* [Map](https://github.com/zegl/Gus/wiki/Types_Map)
