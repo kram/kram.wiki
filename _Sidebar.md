@@ -1,5 +1,5 @@
 ## Gus
-* [Getting Started](https://github.com/zegl/Gus/wiki/Getting-Started)
+* [Getting Started](https://github.com/zegl/Gus/wiki)
 * [Control Flow](https://github.com/zegl/Gus/wiki/Control-Flow)
 * [Contributing](https://github.com/zegl/Gus/wiki/Contributing)
 
