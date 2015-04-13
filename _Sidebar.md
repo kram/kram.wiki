@@ -15,3 +15,6 @@
 * [Null](https://github.com/zegl/Gus/wiki/Types-Null)
 * [List](https://github.com/zegl/Gus/wiki/Types-List)
 * [Map](https://github.com/zegl/Gus/wiki/Types-Map)
+
+## Misc
+* [Type casting](https://github.com/zegl/Gus/wiki/Typecasting)
