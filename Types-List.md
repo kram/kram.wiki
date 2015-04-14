@@ -44,7 +44,7 @@ fruit.Push("pineapple")
 // fruit is now ["apple", "orange", "banana", "pineapple"]
 ```
 
-## `List.Pop()`
+## `List.Pop() Type`
 
 ```dart
 var fruit = ["apple", "orange", "banana", "pineapple"]
@@ -52,4 +52,24 @@ var last = fruit.Pop()
 
 // last is "pineapple"
 // fruit is now ["apple", "orange", "banana"]
+```
+
+## `List.Get(Number) Type`
+
+List.Get() is the same as List[]
+
+```dart
+var friends = ["Rachel Green", "Monica Geller", "Phoebe Buffay-Hannigan", "Joey Tribbiani", "Chandler Bing", "Ross Geller"]
+
+IO.Println(friends.Get(3)) // Joey Tribbiani
+```
+
+## `List.Get(List) List`
+
+List.Get() is the same as List[]
+
+```dart
+var friends = ["Rachel Green", "Monica Geller", "Phoebe Buffay-Hannigan", "Joey Tribbiani", "Chandler Bing", "Ross Geller"]
+
+IO.Println(friends.Get([1,3,5])) // [Monica Geller, Joey Tribbiani, Ross Geller]
 ```
