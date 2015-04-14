@@ -2,8 +2,6 @@
 
 `List`s are a series of Values in a series.
 
-`List`s are a series of Values in a series.
-
 ```dart
 // Define a list of common names
 var names = ["Anna", "Lisa", "Pelle"]
