@@ -2,7 +2,7 @@
 
 `if` and `else` are currently the only available control structures implemented in Gus.
 
-```dart
+```go
 if condition {
 	// Was true
 } else {
@@ -10,7 +10,7 @@ if condition {
 }
 ```
 
-```dart
+```go
 if condition {
 	// Was true
 }
@@ -22,7 +22,7 @@ Gus has support for both C-style *for* and a Python/PHP/Go inspired *for*.
 
 ## C-style
 
-```dart
+```go
 for var a = 0; a < 3; a++ {
     IO.Println(a)
 }
@@ -32,19 +32,19 @@ The above example will print 0, 1, 2
 
 ## For ... in ...
 
-```dart
+```go
 for var num in 1...5 {
     IO.Println(num)
 }
 ```
 
-```dart
+```go
 for var item in [1, 2, 3, "last"] {
 	IO.Println(item)
 }
 ```
 
-```dart
+```go
 for var value in [1000, 2000, 3000, 4000, 5000] {
 	IO.Println(value)	
 }

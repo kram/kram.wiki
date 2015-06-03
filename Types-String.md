@@ -2,7 +2,7 @@
 
 `String`s are a piece of UTF-8 text ,and they are defined by the usage of double quotes (`"`)
 
-```dart
+```go
 var hello = "World"
 ```
 
@@ -14,7 +14,7 @@ var hello = "World"
 
 Returns the uppercase version of `value`
 
-```dart
+```go
 "hello world!".Upper() // "HELLO WORLD!"
 Strings.ToUpper("Hello World!") // "HELLO WORLD!"
 ```
@@ -23,7 +23,7 @@ Strings.ToUpper("Hello World!") // "HELLO WORLD!"
 
 Returns the lowercase version of `value`
 
-```dart
+```go
 "hello world!".Lower() // "hello world!"
 ```
 

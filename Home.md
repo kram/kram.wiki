@@ -24,7 +24,7 @@ When you have your Gus binary ready you're ready to rock, just execute ```Gus /p
 
 One of the main goals of Gus is to have an *extremely* low point of entery, a Hello World is as simple as
 
-```dart
+```go
 IO.Println("Hello World!")
 ```
 

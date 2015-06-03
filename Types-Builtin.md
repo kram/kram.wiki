@@ -6,7 +6,7 @@ All values in Gus are deriving from the default `Class`-object. These are the de
 
 `Bool` can only have two states, `true` or `false`. 
 
-```dart
+```go
 var success = true
 var fail = false
 ```
@@ -17,7 +17,7 @@ var fail = false
 
 A `Number` is the only way to represent a number (eg, 10, 1337 or 123.456) in Gus. It is stored as a [64-bit float](https://golang.org/pkg/builtin/#float64) (see [Double-precision floating-point format](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) and [IEEE floating point](https://en.wikipedia.org/wiki/IEEE_floating_point) for more details).
 
-```dart
+```go
 var negative = -20
 var positive = 1337
 var price = 999.95
@@ -25,11 +25,11 @@ var price = 999.95
 
 If you wish, you can add as many spaces as you want in the middle of your numbers to increase readability.
 
-```dart
+```go
 var tenthousand = 10 000
 ```
 
-```dart
+```go
 if 10000 == 10 000 {
 	IO.Println("They are equal, I promise!")
 }
@@ -41,7 +41,7 @@ if 10000 == 10 000 {
 
 `String`s are a piece of UTF-8 text ,and they are defined by the usage of double quotes (`"`)
 
-```dart
+```go
 var hello = "World"
 ```
 
@@ -51,7 +51,7 @@ var hello = "World"
 
 `List`s are a series of Values in a series.
 
-```dart
+```go
 // Define a list of common names
 var names = ["Anna", "Lisa", "Pelle"]
 
@@ -67,7 +67,7 @@ IO.Println(names[1...2) // ["Lisa", "Pelle"]
 
 The list is 0-indexed, and the values can be of any type, and you can mix and match as much as you want.
 
-```dart
+```go
 var example = [
 	1337,
 	"YOLO",
@@ -86,7 +86,7 @@ var example = [
 
 `Map`s are a set of Values, each Value is saved behind a `String`.
 
-```dart
+```go
 var capitals = {
 	"Sweden": "Stockholm",
 	"Norway": "Oslo",

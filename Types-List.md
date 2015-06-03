@@ -2,7 +2,7 @@
 
 `List`s are a series of Values in a series.
 
-```dart
+```go
 // Define a list of common names
 var names = ["Anna", "Lisa", "Pelle"]
 
@@ -18,7 +18,7 @@ IO.Println(names[1...2) // ["Lisa", "Pelle"]
 
 The list is 0-indexed, and the values can be of any type, and you can mix and match as much as you want.
 
-```dart
+```go
 var example = [
 	1337,
 	"YOLO",
@@ -35,7 +35,7 @@ var example = [
 
 ## `List.Push(Type)`
 
-```dart
+```go
 var fruit = ["apple", "orange", "banana"]
 fruit.Push("pineapple")
 
@@ -44,7 +44,7 @@ fruit.Push("pineapple")
 
 ## `List.Pop() Type`
 
-```dart
+```go
 var fruit = ["apple", "orange", "banana", "pineapple"]
 var last = fruit.Pop()
 
@@ -56,7 +56,7 @@ var last = fruit.Pop()
 
 List.Get() is the same as List[]
 
-```dart
+```go
 var friends = ["Rachel Green", "Monica Geller", "Phoebe Buffay-Hannigan", "Joey Tribbiani", "Chandler Bing", "Ross Geller"]
 
 IO.Println(friends.Get(3)) // Joey Tribbiani
@@ -66,7 +66,7 @@ IO.Println(friends.Get(3)) // Joey Tribbiani
 
 List.Get() is the same as List[]
 
-```dart
+```go
 var friends = ["Rachel Green", "Monica Geller", "Phoebe Buffay-Hannigan", "Joey Tribbiani", "Chandler Bing", "Ross Geller"]
 
 IO.Println(friends.Get([1,3,5])) // [Monica Geller, Joey Tribbiani, Ross Geller]

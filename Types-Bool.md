@@ -2,7 +2,7 @@
 
 `Bool` can only have two states, `true` or `false`. 
 
-```dart
+```go
 var success = true
 var fail = false
 ```

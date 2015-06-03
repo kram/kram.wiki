@@ -1,6 +1,6 @@
 # Types / Map
 
-```dart
+```go
 var friends = {
 	"Rachel": "Green",
 	"Monica": "Geller",
@@ -23,7 +23,7 @@ Keys needs to be of the type `String`, while the value can be any `Type` (even o
 
 ## `Map.Set(String, Type)`
 
-```dart
+```go
 var capitals = {
 	"Sweden": "Stockholm",
 	"Norway": "Oslo",
@@ -37,7 +37,7 @@ IO.Println(capitals["Denmark"]) // Copenhagen
 
 ## `Map.Get(String) Type`
 
-```dart
+```go
 capitals.Get("Denmark")
 
 // Which is equal to
@@ -46,7 +46,7 @@ capitals["Denmark"]
 
 ## `Map.Has(String) Bool`
 
-```dart
+```go
 capitals.Has("Germany") // false
 capitals.Has("Norway") // true
 ```

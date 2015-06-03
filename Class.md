@@ -4,7 +4,7 @@ In Gus, all builtins are classes by default, but you can also create your own cu
 
 Defining a class is very similar to how it might look in other C-inspired languages.
 
-```dart
+```go
 class Magician {}
 ```
 
@@ -12,7 +12,7 @@ class Magician {}
 
 Public methods a begin with a uppercase letter, that means that you can use `Say()` outside of Magician, but that `whisper()` only can be used from within an instance of `Magician` eg. from another method. Static methods are prefixed with the keyword `static` and can be used without being in an instance, eg. `Magician.Foo()`
 
-```dart
+```go
 class Magician {
     Say() {
         IO.Println("Hocus Pocus!")
@@ -38,7 +38,7 @@ var Harry = new Magician()
 
 This lets you use `Harry` as following
 
-```dart
+```go
 Harry.Say() // Hocus Pocus!
 ```
 
@@ -67,7 +67,7 @@ Harry.Say("Ron") // "I am Ron, I like Cards"
 
 Continuing from the example above
 
-```dart
+```go
 // Any parameter
 Harry.Say(speciality = "jumping") // "I am Pedro, I like jumping"
 

@@ -4,7 +4,7 @@
 
 Returns the file content of `path` as a `String`
 
-```dart
+```go
 File.Read("example.txt")
 ```
 
@@ -12,6 +12,6 @@ File.Read("example.txt")
 
 Writes the value of `content` to the a file at `path`
 
-```dart
+```go
 File.Write("example.txt", "Hello File!")
 ```

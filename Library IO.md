@@ -4,7 +4,7 @@ The `IO` library has 2 methods.
 
 Prints each parameter to the screen, followed by a newline.
 
-```dart
+```go
 IO.Println("Hello World!")
 ```
 
