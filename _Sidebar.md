@@ -16,6 +16,10 @@
 * [List](https://github.com/zegl/Gus/wiki/Types-List)
 * [Map](https://github.com/zegl/Gus/wiki/Types-Map)
 
+### Types / Class
+* [Class](https://github.com/zegl/Gus/wiki/Class)
+* [Arithmetic Overloading](https://github.com/zegl/Gus/wiki/Class---Overloading-Arithmetic-Operators)
+
 ## Misc
 * [Type casting](https://github.com/zegl/Gus/wiki/Typecasting)
 
