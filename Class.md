@@ -1,4 +1,4 @@
-In Gus, everything is a Class.
+In Gus, all builtins are classes by default, but you can also create your own custom classes.
 
 ## Define a class
 
@@ -40,4 +40,37 @@ This lets you use `Harry` as following
 
 ```dart
 Harry.Say() // Hocus Pocus!
+```
+
+## Default parameter values
+
+```
+class Magician {
+    Say(name = "Pedro", speciality = "Cards") {
+        IO.Println("I am " +  name + ", I like " + speciality)
+    }
+}
+
+var Harry = new Magician()
+
+// Normally, you would use a method like this
+Harry.Say("Harry", "to kill Voldemort") // "I am Harry, I like to kill Voldemort"
+
+// But you can also use it without any parameters at all
+Harry.Say() // "I am Pedro, I like Cards"
+
+// Or only the first one
+Harry.Say("Ron") // "I am Ron, I like Cards"
+```
+
+## Named arguments
+
+Continuing from the example above
+
+```dart
+// Any parameter
+Harry.Say(speciality = "jumping") // "I am Pedro, I like jumping"
+
+// Or as many of them as you want, in any order
+Harry.Say(speciality = "Cho Chang", name = "Harry Potter") // "I am Harry Potter, I like Cho Chang"
 ```
