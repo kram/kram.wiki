@@ -18,3 +18,6 @@
 
 ## Misc
 * [Type casting](https://github.com/zegl/Gus/wiki/Typecasting)
+
+## Extras
+* [Benchmark](https://github.com/zegl/Gus/wiki/Benchmark)
