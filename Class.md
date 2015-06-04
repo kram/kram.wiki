@@ -32,7 +32,7 @@ class Magician {
 
 You can simply define `Harry` as an instance of `Magician`, by doing:
 
-```
+```go
 var Harry = new Magician()
 ```
 
@@ -44,7 +44,7 @@ Harry.Say() // Hocus Pocus!
 
 ## Default parameter values
 
-```
+```go
 class Magician {
     Say(name = "Pedro", speciality = "Cards") {
         IO.Println("I am " +  name + ", I like " + speciality)
