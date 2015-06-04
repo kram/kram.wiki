@@ -74,3 +74,21 @@ Harry.Say(speciality = "jumping") // "I am Pedro, I like jumping"
 // Or as many of them as you want, in any order
 Harry.Say(speciality = "Cho Chang", name = "Harry Potter") // "I am Harry Potter, I like Cho Chang"
 ```
+
+## Constructor
+
+A constructor is a method that is executed when a new instance of the class is created. In Gus this method is called `New`, and using it together with parameters works just as calling a method.
+
+```go
+class Human {
+	// Constructor method
+	New(name = "Gustav", age = 20) {
+		IO.Println("Initialized with name: " + name)
+		IO.Println("Initialized with age: " + new String(age))
+	}
+}
+
+new Human("Gustav")
+new Human("Pelle", 13)
+new Human(age = 22)
+```
