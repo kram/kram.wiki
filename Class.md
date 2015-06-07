@@ -10,16 +10,12 @@ class Magician {}
 
 ## Defining methods
 
-Public methods a begin with a uppercase letter, that means that you can use `Say()` outside of Magician, but that `whisper()` only can be used from within an instance of `Magician` eg. from another method. Static methods are prefixed with the keyword `static` and can be used without being in an instance, eg. `Magician.Foo()`
+Static methods are prefixed with the keyword `static` and can be used without being in an instance, eg. `Magician.Foo()`
 
 ```go
 class Magician {
     Say() {
         IO.Println("Hocus Pocus!")
-    }
-
-    whisper() {
-        IO.Println("Hey, I'm a private method.")
     }
 
     static Foo() {
