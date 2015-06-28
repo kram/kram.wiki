@@ -1,6 +1,6 @@
 # If / Else
 
-`if` and `else` are currently the only available control structures implemented in Gus.
+`if` and `else` are currently the only available control structures implemented in kram.
 
 ```go
 if condition {
@@ -18,7 +18,7 @@ if condition {
 
 # For (loops)
 
-Gus has support for both C-style *for* and a Python/PHP/Go inspired *for*.
+kram has support for both C-style *for* and a Python/PHP/Go inspired *for*.
 
 ## C-style
 

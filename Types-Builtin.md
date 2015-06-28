@@ -1,6 +1,6 @@
 # Types / Builtin
 
-All values in Gus are deriving from the default `Class`-object. These are the default *builtin* values in Gus that all other types (aka Methods/Classes/Libraries) derive from.
+All values in kram are deriving from the default `Class`-object. These are the default *builtin* values in kram that all other types (aka Methods/Classes/Libraries) derive from.
 
 # Bool
 
@@ -13,9 +13,9 @@ var fail = false
 
 # Number
 
-*Read more: [Number](https://github.com/zegl/Gus/wiki/Types_Number)*
+*Read more: [Number](https://github.com/kram/kram/wiki/Types_Number)*
 
-A `Number` is the only way to represent a number (eg, 10, 1337 or 123.456) in Gus. It is stored as a [64-bit float](https://golang.org/pkg/builtin/#float64) (see [Double-precision floating-point format](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) and [IEEE floating point](https://en.wikipedia.org/wiki/IEEE_floating_point) for more details).
+A `Number` is the only way to represent a number (eg, 10, 1337 or 123.456) in kram. It is stored as a [64-bit float](https://golang.org/pkg/builtin/#float64) (see [Double-precision floating-point format](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) and [IEEE floating point](https://en.wikipedia.org/wiki/IEEE_floating_point) for more details).
 
 ```go
 var negative = -20
@@ -37,7 +37,7 @@ if 10000 == 10 000 {
 
 # String
 
-*Read more: [String](https://github.com/zegl/Gus/wiki/Types_String)*
+*Read more: [String](https://github.com/kram/kram/wiki/Types_String)*
 
 `String`s are a piece of UTF-8 text ,and they are defined by the usage of double quotes (`"`)
 
@@ -47,7 +47,7 @@ var hello = "World"
 
 # List
 
-*Read more: [List](https://github.com/zegl/Gus/wiki/Types_List)*
+*Read more: [List](https://github.com/kram/kram/wiki/Types_List)*
 
 `List`s are a series of Values in a series.
 
@@ -82,7 +82,7 @@ var example = [
 
 # Map
 
-*Read more: [Map](https://github.com/zegl/Gus/wiki/Types_Map)*
+*Read more: [Map](https://github.com/kram/kram/wiki/Types_Map)*
 
 `Map`s are a set of Values, each Value is saved behind a `String`.
 

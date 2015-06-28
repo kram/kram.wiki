@@ -1,6 +1,6 @@
 # Types / Number
 
-A `Number` is the only way to represent a number (eg, 10, 1337 or 123.456) in Gus. It is stored as a [64-bit float](https://golang.org/pkg/builtin/#float64) (see [Double-precision floating-point format](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) and [IEEE floating point](https://en.wikipedia.org/wiki/IEEE_floating_point) for more details).
+A `Number` is the only way to represent a number (eg, 10, 1337 or 123.456) in kram. It is stored as a [64-bit float](https://golang.org/pkg/builtin/#float64) (see [Double-precision floating-point format](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) and [IEEE floating point](https://en.wikipedia.org/wiki/IEEE_floating_point) for more details).
 
 ```go
 var negative = -20

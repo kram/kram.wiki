@@ -1,6 +1,6 @@
 # Types / Range
 
-*Ranges* is an easy way to create and initialize [Lists](https://github.com/zegl/Gus/wiki/List).
+*Ranges* is an easy way to create and initialize [Lists](https://github.com/kram/kram/wiki/List).
 
 ## Exclusive
 

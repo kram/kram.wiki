@@ -1,4 +1,4 @@
-In Gus, all builtins are classes by default, but you can also create your own custom classes.
+In kram, all builtins are classes by default, but you can also create your own custom classes.
 
 ## Define a class
 
@@ -73,7 +73,7 @@ Harry.Say(speciality = "Cho Chang", name = "Harry Potter") // "I am Harry Potter
 
 ## Constructor
 
-A constructor is a method that is executed when a new instance of the class is created. In Gus this method is called `New`, and using it together with parameters works just as calling a method.
+A constructor is a method that is executed when a new instance of the class is created. In kram this method is called `New`, and using it together with parameters works just as calling a method.
 
 ```go
 class Human {
