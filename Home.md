@@ -1,5 +1,10 @@
 # Getting started
 
+**NOTICE:** The wiki has not been updated to the latest version of kram (eg. the port to C++) and is simply not correct anymore.
+
+---
+
+
 It is really easy to get started. Just install [Golang](http://golang.org) and you should be ready to rock in just a few seconds!
 
 ## Building
